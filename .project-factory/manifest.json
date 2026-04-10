@@ -1,0 +1,19 @@
+{
+  "project_name": "angular-scheduler",
+  "generated_at": "2026-04-10T14:21:03.047803+00:00",
+  "quality_profile": "production",
+  "documentation_policy": {
+    "no_emoji": true,
+    "plain_markdown": true
+  },
+  "stack": [
+    "python",
+    "typescript"
+  ],
+  "file_count": 96,
+  "artifacts": {
+    "readme": "README.md",
+    "architecture_doc": "docs/ARCHITECTURE.md",
+    "operations_doc": "docs/OPERATIONS.md"
+  }
+}
